@@ -1,0 +1,125 @@
+/* Soft pastel background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2EDD1;/* Soft pastel background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #DDF6D2; /* pastel pink */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Heading style */
+h1 {
+    text-align: center;
+    color: #6d597a; /* muted purple */
+    margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+    width: 85%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #fffdfd; /* soft white */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table header */
+thead th {
+    background-color: #cdb4db; /* pastel lavender */
+    color: #3c2a4d;
+    padding: 12px;
+    font-size: 16px;
+}
+
+/* Table rows */
+tbody td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #e8dff5;
+    color: #4a4a4a;
+}
+
+/* Alternate row colors */
+tbody tr:nth-child(even) {
+    background-color: #fcefee; /* very light pink */
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background-color: #f8e1f4; /* pastel magenta */
+    transition: 0.3s;
+}
+
+/* Special colors for Pass/Fail */
+tbody td:last-child {
+    font-weight: bold;
+}
+tbody td:last-child:contains("Pass") {
+    color: #4caf50; /* pastel green */
+}
+tbody td:last-child:contains("Fail") {
+    color: #e57373; /* pastel red */
+}; /* pastel pink */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Heading style */
+h1 {
+    text-align: center;
+    color: #6d597a; /* muted purple */
+    margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+    width: 85%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #fffdfd; /* soft white */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table header */
+thead th {
+    background-color: #cdb4db; /* pastel lavender */
+    color: #3c2a4d;
+    padding: 12px;
+    font-size: 16px;
+}
+
+/* Table rows */
+tbody td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #e8dff5;
+    color: #4a4a4a;
+}
+
+/* Alternate row colors */
+tbody tr:nth-child(even) {
+    background-color: #fcefee; /* very light pink */
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background-color: #f8e1f4; /* pastel magenta */
+    transition: 0.3s;
+}
+
+/* Special colors for Pass/Fail */
+tbody td:last-child {
+    font-weight: bold;
+}
+tbody td:last-child:contains("Pass") {
+    color: #4caf50; /* pastel green */
+}
+tbody td:last-child:contains("Fail") {
+    color: #e57373; /* pastel red */
+}

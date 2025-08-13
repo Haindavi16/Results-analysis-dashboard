@@ -1,0 +1,52 @@
+/* Apply a soft pastel background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2EDD1; /* pastel pink */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main heading style */
+h1 {
+    text-align: center;
+    color: #6d597a; /* muted purple */
+    margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #fffdfd; /* soft white */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table header */
+thead th {
+    background-color: #cdb4db; /* pastel lavender */
+    color: #3c2a4d;
+    padding: 12px;
+    font-size: 16px;
+}
+
+/* Table rows */
+tbody td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #e8dff5;
+    color: #4a4a4a;
+}
+
+/* Alternate row colors */
+tbody tr:nth-child(even) {
+    background-color: #fcefee; /* very light pink */
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background-color: #f8e1f4; /* pastel magenta */
+    transition: 0.3s;
+}

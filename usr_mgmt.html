@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+    <link rel="stylesheet" href="urs_mgmt.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-heading">User Registration</h1>z
+        
+        <div class="form-card">
+            <!-- Full Name -->
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter full name">
+            </div>
+
+            <!-- Email Address -->
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter email address">
+            </div>
+
+            <!-- Role -->
+            <div class="form-group">
+                <label for="role">Role</label>
+                <select id="role">
+                    <option>Select a role</option>
+                    <option>Admin</option>
+                    <option>User</option>
+                    <option>Guest</option>
+                </select>
+            </div>
+
+            <!-- Password and Register Button -->
+            <div class="form-group password-container">
+                <div>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter password">
+                </div>
+                <button class="register-btn">Register User</button>
+            </div>
+        </div>
+
+        <!-- User Info Table -->
+        <h2 class="sub-heading">User Information</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Full Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Haindavi</td>
+                    <td>haindavi@example.com</td>
+                    <td>Admin</td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Yesaswini</td>
+                    <td>yesaswini@example.com</td>
+                    <td>User</td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
